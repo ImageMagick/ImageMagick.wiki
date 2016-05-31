@@ -64,4 +64,7 @@ Here are just a few examples of what ImageMagick can do:
 
 #### News
 
-The design of ImageMagick is an evolutionary process, with the design and implementation efforts serving to influence and guide further progress in the other.  With [ImageMagick version 7](http://nextgen.imagemagick.org), we aim to improve the design based on lessons learned from the version 6 implementation.  See the [porting](http://www.imagemagick.org/script/porting.php) guide to track the progress of the version 7 development effort.
+Now that ImageMagick version 7 is released, we continue to maintain the legacy release of 
+[ImageMagick version 6](http://legacy.imagemagick.org).
+
+ImageMagick best practices strongly encourages you to configure a [policy](https://www.imagemagick.org/discourse-server/viewtopic.php?f=4&t=26801) that suits your local environment.

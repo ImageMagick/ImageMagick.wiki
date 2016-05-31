@@ -26,6 +26,9 @@ ImageMagick is available from http://www.imagemagick.org/script/binary-releases.
 
 The authoritative ImageMagick web site is http://www.imagemagick.org. The authoritative source code repository is http://git.imagemagick.org/repos/ImageMagick/.
 
+We continue to maintain the legacy release of ImageMagick, version 6, at http://legacy.imagemagick.org.
+
+
 #### Features and Capabilities
 
 Here are just a few examples of what ImageMagick can do:
@@ -61,6 +64,7 @@ Here are just a few examples of what ImageMagick can do:
 * [ImageMagick on the iPhone](http://www.imagemagick.org/script/binary-releases.php#iOS): convert, edit, or compose images on your iPhone.
 
 [Examples of ImageMagick Usage](http://www.imagemagick.org/Usage/), shows how to use ImageMagick from the command-line to accomplish any of these tasks and much more. Also, see [Fred's ImageMagick Scripts](http://www.fmwconcepts.com/imagemagick/): a plethora of command-line scripts that perform geometric transforms, blurs, sharpens, edging, noise removal, and color manipulations. With [Magick.NET](https://magick.codeplex.com/), use ImageMagick without having to install ImageMagick on your server or desktop.
+
 
 #### News
 

@@ -71,9 +71,19 @@ Here are just a few [examples](https://imagemagick.org/script/examples.php) of w
 
 #### News
 
-ImageMagick best practices **strongly** encourages you to configure a [security policy](https://imagemagick.org/script/security-policy.php) that suits your local environment.
+In order to enhance the support for multi-spectral images, we had to modify the enumeration values for PixelChannel, specifically for CompositeMaskPixelChannel and MetaPixelChannel. To properly support multiple meta channels such as meta, meta1, meta2, etc., MetaPixelChannel needed to be declared as the last channel enumeration. Although only a few apps currently support multispectral images, we anticipate minimal impact with this change. To accommodate the modification, we have incremented the release and library revision from 0 to 1.
 
-Now that ImageMagick version 7 is released, we continue to maintain the legacy release of ImageMagick, version 6, at https://legacy.imagemagick.org. Learn how ImageMagick version 7 differs from previous versions with our [porting guide](https://imagemagick.org/script/porting.php).
+We recently updated Anthony's [ImageMagick Example Usage](https://imagemagick.org/Usage) pages to support version 7 tools and options.
+
+Recent releases of ImageMagick 7 continue to evolve our support of [Multispectral imagery](https://imagemagick.org/script/architecture.php#multispectral). PSD, TIFF, MIFF, MPC, and FTXT can now read and write multispectral images with more multispectral formats to follow.
+
+We now provide [portable ARM Win64](https://imagemagick.org/script/download.php#windows) static releases. Just copy to your host and run (no installer, no Windows registry entries). Thanks to [@dlemstra](https://github.com/dlemstra) for the ARM release.
+
+[@Snibgo](https://github.com/snibgo) contributed a [Fx](https://imagemagick.org/script/fx.php) special-effects image operator interpretter. It has vastly improved error checking and performance.
+
+[@fmw42](https://github.com/fmw42) contributed [seamless and saliency blending](https://github.com/ImageMagick/ImageMagick/discussions/4712) composite operators.
+
+#### Performance
 
 Want more performance from ImageMagick? Try these options:
 

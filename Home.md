@@ -18,7 +18,7 @@ The main website for ImageMagick can be found at [https://imagemagick.org](https
 
 It is strongly recommended to establish a [security policy](https://imagemagick.org/script/security-policy.php) suitable for your local environment before utilizing ImageMagick.
 
-#### Features and Capabilities
+### Features and Capabilities
 
 One of the key features of ImageMagick is its support for scripting and automation. This allows users to create complex image manipulation pipelines that can be run automatically, without the need for manual intervention. This can be especially useful for tasks that require the processing of large numbers of images, or for tasks that need to be performed on a regular basis.
 
@@ -69,7 +69,7 @@ Here are just a few [examples](https://imagemagick.org/script/examples.php) of w
 
 [Examples of ImageMagick Usage](https://imagemagick.org/Usage/), demonstrates how to use the software from the [command line](https://imagemagick.org/script/command-line-processing.php) to achieve various effects. There are also several scripts available on the website called [Fred's ImageMagick Scripts](http://www.fmwconcepts.com/imagemagick/), which can be used to apply geometric transforms, blur and sharpen images, remove noise, and perform other operations. Additionally, there is a tool called [Magick.NET](https://github.com/dlemstra/Magick.NET) that allows users to access the functionality of ImageMagick without having to install the software on their own systems. Finally, the website also includes a [Cookbook](http://im.snibgo.com/) with tips and examples for using ImageMagick on Windows systems.
 
-#### News
+### News
 
 In order to enhance the support for multi-spectral images, we had to modify the enumeration values for PixelChannel, specifically for CompositeMaskPixelChannel and MetaPixelChannel. To properly support multiple meta channels such as meta, meta1, meta2, etc., MetaPixelChannel needed to be declared as the last channel enumeration. Although only a few apps currently support multispectral images, we anticipate minimal impact with this change. To accommodate the modification, we have incremented the release and library revision from 0 to 1.
 
@@ -83,7 +83,7 @@ We now provide [portable ARM Win64](https://imagemagick.org/script/download.php#
 
 [@fmw42](https://github.com/fmw42) contributed [seamless and saliency blending](https://github.com/ImageMagick/ImageMagick/discussions/4712) composite operators.
 
-#### Performance
+### Performance
 
 Want more performance from ImageMagick? Try these options:
 

@@ -69,7 +69,8 @@ Here are just a few [examples](https://imagemagick.org/script/examples.php) of w
 
 #### News
 
-ImageMagick best practices **strongly** encourages you to configure a [security policy](https://imagemagick.org/script/security-policy.php) that suits your local environment.
+
+Creating a security policy that fits your specific local environment before making use of ImageMagick is highly advised. You can find guidance on setting up this [policy](https://imagemagick.org/script/security-policy.php), and it's important to verify your policy using the [validation](https://imagemagick-secevaluator.doyensec.com/) tool.
 
 Now that ImageMagick version 7 is released, we continue to maintain the legacy release of ImageMagick, version 6, at https://legacy.imagemagick.org. Learn how ImageMagick version 7 differs from previous versions with our [porting guide](https://imagemagick.org/script/porting.php).
 
